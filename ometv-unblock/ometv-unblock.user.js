@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         OmeTV Virtual Camera Unblock
 // @namespace    sobakintech
-// @version      2
+// @version      3
 // @description  Use OBS and other virtual cameras on ome.tv without getting blocked.
 // @match        *://ome.tv/*
 // @match        *://*.ome.tv/*
@@ -9,10 +9,10 @@
 // @grant        none
 // @author       sobakintech
 // @license      MIT
-// @homepageURL  https://github.com/sobakintech/userscripts
+// @homepageURL  https://github.com/sobakintech/userscripts/tree/main/ometv-unblock
 // @supportURL   https://github.com/sobakintech/userscripts/issues
-// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock.user.js
-// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock.user.js
+// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock/ometv-unblock.user.js
+// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-unblock/ometv-unblock.user.js
 // ==/UserScript==
 
 (() => {

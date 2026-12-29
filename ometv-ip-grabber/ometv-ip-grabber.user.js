@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         OmeTV IP Grabber
 // @namespace    sobakintech
-// @version      3
+// @version      4
 // @description  See the IP addresses of strangers on ome.tv.
 // @match        *://ome.tv/*
 // @match        *://*.ome.tv/*
@@ -9,10 +9,10 @@
 // @grant        none
 // @author       sobakintech
 // @license      MIT
-// @homepageURL  https://github.com/sobakintech/userscripts
+// @homepageURL  https://github.com/sobakintech/userscripts/tree/main/ometv-ip-grabber
 // @supportURL   https://github.com/sobakintech/userscripts/issues
-// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-ip-grabber.user.js
-// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-ip-grabber.user.js
+// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-ip-grabber/ometv-ip-grabber.user.js
+// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/ometv-ip-grabber/ometv-ip-grabber.user.js
 // ==/UserScript==
 
 (() => {

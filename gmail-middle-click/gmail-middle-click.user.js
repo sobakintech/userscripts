@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Gmail middle click
 // @namespace    gmail-middle-click
-// @version      1.0.1
+// @version      1.0.2
 // @description  Middle click an email in the list to open it in a new background tab.
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=mail.google.com
 // @match        https://mail.google.com/mail/*
@@ -10,10 +10,10 @@
 // @grant        GM_openInTab
 // @author       sobakintech
 // @license      MIT
-// @homepageURL  https://github.com/sobakintech/userscripts
+// @homepageURL  https://github.com/sobakintech/userscripts/tree/main/gmail-middle-click
 // @supportURL   https://github.com/sobakintech/userscripts/issues
-// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/gmail-middle-click.user.js
-// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/gmail-middle-click.user.js
+// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/gmail-middle-click/gmail-middle-click.user.js
+// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/gmail-middle-click/gmail-middle-click.user.js
 // ==/UserScript==
 
 (() => {

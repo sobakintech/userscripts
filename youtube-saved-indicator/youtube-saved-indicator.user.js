@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube saved indicator
 // @namespace    youtube-saved-indicator
-// @version      1.0.2
+// @version      1.0.3
 // @description  Fills in the Save button when the video is already in one of your playlists.
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=youtube.com
 // @match        https://www.youtube.com/*
@@ -10,10 +10,10 @@
 // @grant        none
 // @author       sobakintech
 // @license      MIT
-// @homepageURL  https://github.com/sobakintech/userscripts
+// @homepageURL  https://github.com/sobakintech/userscripts/tree/main/youtube-saved-indicator
 // @supportURL   https://github.com/sobakintech/userscripts/issues
-// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/youtube-saved-indicator.user.js
-// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/youtube-saved-indicator.user.js
+// @downloadURL  https://raw.githubusercontent.com/sobakintech/userscripts/main/youtube-saved-indicator/youtube-saved-indicator.user.js
+// @updateURL    https://raw.githubusercontent.com/sobakintech/userscripts/main/youtube-saved-indicator/youtube-saved-indicator.user.js
 // ==/UserScript==
 
 (() => {
