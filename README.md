@@ -9,10 +9,13 @@ Small scripts that fix or add things on websites I use. Each one has its own fol
 
 ## Installing
 
-1. Get a userscript manager. On Chrome and Brave use [Tampermonkey](https://www.tampermonkey.net/). On [Edge](https://microsoftedge.microsoft.com/addons/detail/eeagobfjdenkkddmbclomhiblgggliao) and [Firefox](https://addons.mozilla.org/firefox/addon/violentmonkey/), Violentmonkey works too.
+1. Install [Violentmonkey](https://violentmonkey.github.io/) for [Chrome, Brave and other Chromium browsers](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag), [Edge](https://microsoftedge.microsoft.com/addons/detail/eeagobfjdenkkddmbclomhiblgggliao) or [Firefox](https://addons.mozilla.org/firefox/addon/violentmonkey/). In everything except Firefox, also open its details on the extensions page and turn on "Allow User Scripts".
 2. Open the script's folder above, click **Install** and confirm in the page that opens.
 
 Updates arrive automatically.
+
+> [!WARNING]
+> Avoid Tampermonkey. The [privacy policy on its Firefox page](https://addons.mozilla.org/en-US/firefox/addon/tampermonkey/privacy/) says that when it checks for updates to its script blacklist, it collects data such as "websites that you visit" and your IP address. It also sends usage statistics. You have to turn both off yourself in its settings, and it [hasn't been open source since version 2.9](https://github.com/Tampermonkey/tampermonkey), so it's hard to check what it really sends. Violentmonkey is open source and [collects nothing](https://violentmonkey.github.io/privacy/).
 
 ## Issues
 
