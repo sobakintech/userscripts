@@ -1,8 +1,8 @@
 # Userscripts
 
-Small scripts that fix or add things on websites I use. Each one has its own folder with a readme.
+Small scripts that fix or add things on websites I use. Each one has its own folder with a readme. They're all on [Greasy Fork](https://greasyfork.org/en/users/1618921-sobakintech) too.
 
-- [Gmail middle click](gmail-middle-click): middle click an email to open it in a new background tab.
+- [Gmail middle click](gmail-middle-click): middle click emails, folders and buttons to open them in a new background tab.
 - [YouTube saved indicator](youtube-saved-indicator): fills in the Save button when the video is already in one of your playlists.
 - [OmeTV Virtual Camera Unblock](ometv-unblock): lets you use OBS and other virtual cameras on ome.tv.
 - [OmeTV IP Grabber](ometv-ip-grabber): shows a stranger's IP address, location and ISP in the ome.tv chat.
